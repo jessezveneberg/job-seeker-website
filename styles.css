@@ -1,0 +1,528 @@
+/* Загальні стилі */
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+}
+
+header {
+    background: #35424a;
+    color: #ffffff;
+    padding-top: 30px;
+    min-height: 70px;
+    border-bottom: #e8491d 3px solid;
+}
+
+header a {
+    color: #ffffff;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 16px;
+}
+
+header ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    overflow: hidden;
+}
+
+header li {
+    float: left;
+    display: inline;
+    padding: 0 20px 0 20px;
+}
+
+header #branding {
+    float: left;
+}
+
+header #branding h1 {
+    margin: 0;
+}
+
+header nav {
+    float: right;
+    margin-top: 10px;
+}
+
+header .highlight, header .current a {
+    color: #e8491d;
+    font-weight: bold;
+}
+
+header a:hover {
+    color: #cccccc;
+    font-weight: bold;
+}
+
+/* Форми */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-control {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.btn {
+    display: inline-block;
+    background: #35424a;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+    text-align: center;
+}
+
+.btn:hover {
+    background: #e8491d;
+}
+
+/* Таблиці */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #35424a;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* Повідомлення */
+.alert {
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid transparent;
+    border-radius: 4px;
+}
+
+.alert-success {
+    color: #3c763d;
+    background-color: #dff0d8;
+    border-color: #d6e9c6;
+}
+
+.alert-danger {
+    color: #a94442;
+    background-color: #f2dede;
+    border-color: #ebccd1;
+}
+
+/* Пошук */
+.search-container {
+    margin: 20px 0;
+    padding: 20px;
+    background: #fff;
+    border-radius: 4px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.search-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.search-filters .form-group {
+    flex: 1;
+    min-width: 200px;
+}
+
+/* Картки вакансій/кандидатів */
+.card {
+    background: #fff;
+    border-radius: 4px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+    padding: 20px;
+}
+
+.card-header {
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.card-title {
+    margin: 0;
+    color: #35424a;
+}
+
+.card-subtitle {
+    margin: 5px 0;
+    color: #666;
+    font-size: 0.9em;
+}
+
+.card-body {
+    margin-bottom: 15px;
+}
+
+.card-footer {
+    border-top: 1px solid #eee;
+    padding-top: 10px;
+    margin-top: 15px;
+}
+
+/* Стилі для статусних бейджів */
+.status-badge {
+    padding: 5px 10px;
+    border-radius: 3px;
+    font-size: 0.8em;
+    font-weight: bold;
+    color: white;
+}
+
+.status-badge.pending {
+    background-color: #f39c12;
+}
+
+.status-badge.reviewed {
+    background-color: #3498db;
+}
+
+.status-badge.accepted {
+    background-color: #2ecc71;
+}
+
+.status-badge.rejected {
+    background-color: #e74c3c;
+}
+
+.status-badge.active {
+    background-color: #2ecc71;
+}
+
+.status-badge.inactive {
+    background-color: #f39c12;
+}
+
+.status-badge.filled {
+    background-color: #3498db;
+}
+
+/* Стилі для сторінки профілю */
+.profile-page {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.profile-page .form-group {
+    margin-bottom: 20px;
+}
+
+.change-password {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+
+/* Стилі для таблиць з діями */
+table .actions {
+    white-space: nowrap;
+}
+
+table .actions .btn {
+    margin: 2px;
+    padding: 5px 10px;
+    font-size: 0.8em;
+}
+
+/* Стилі для сторінки створення/редагування вакансій */
+.post-job, .edit-job {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.post-job textarea, .edit-job textarea {
+    min-height: 150px;
+}
+
+/* Адаптивність для таблиць */
+@media (max-width: 768px) {
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+}
+
+/* Стилі для сторінки деталей заявки */
+.application-details .card {
+    margin-bottom: 30px;
+}
+
+.application-details .cover-letter,
+.application-details .candidate-info {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+}
+
+.application-details .candidate-info > div {
+    margin-bottom: 15px;
+}
+
+/* Стилі для списку співбесід */
+.interviews-section {
+    margin-top: 40px;
+}
+
+.interview-card {
+    margin-bottom: 20px;
+}
+
+.interview-card .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.interview-card .overdue {
+    color: #ff4444;
+    font-style: italic;
+}
+
+/* Стилі для сторінки деталей співбесіди */
+.interview-details .interview-info {
+    margin-bottom: 20px;
+}
+
+.interview-details .contact-info {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+}
+
+/* Адаптивність для карток */
+@media (max-width: 600px) {
+    .interview-card .card-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .interview-card .card-header h4,
+    .interview-card .card-header p {
+        margin: 5px 0;
+    }
+    
+    .card-footer .btn {
+        margin-bottom: 5px;
+        width: 100%;
+    }
+}
+
+/* Стилі для сторінки планування співбесіди */
+.schedule-interview {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.schedule-interview .application-info {
+    margin-bottom: 20px;
+    padding: 15px;
+    background: #f9f9f9;
+    border-radius: 4px;
+}
+
+/* Стилі для сторінки управління співробітниками */
+.manage-employees-page {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.manage-employees-page .employee-form {
+    background: #fff;
+    padding: 20px;
+    border-radius: 4px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.manage-employees-page .employees-table {
+    background: #fff;
+    border-radius: 4px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Стилі для сторінки освіти */
+.education-page {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.education-page .education-form {
+    background: #fff;
+    padding: 20px;
+    border-radius: 4px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.education-page .education-list {
+    margin-top: 20px;
+}
+
+.education-page .card {
+    margin-bottom: 15px;
+}
+
+/* Стилі для сторінки досвіду роботи */
+.work-experience-page {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.work-experience-page .experience-form {
+    background: #fff;
+    padding: 20px;
+    border-radius: 4px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.work-experience-page .experience-list {
+    margin-top: 20px;
+}
+
+.work-experience-page .card {
+    margin-bottom: 15px;
+}
+
+/* Стилі для сторінки управління користувачами */
+.manage-users-page {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.manage-users-page .user-form {
+    background: #fff;
+    padding: 20px;
+    border-radius: 4px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.manage-users-page .users-table {
+    background: #fff;
+    border-radius: 4px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Стилі для сторінки управління вакансіями */
+.manage-vacancies-page {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.manage-vacancies-page .vacancy-form {
+    background: #fff;
+    padding: 20px;
+    border-radius: 4px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.manage-vacancies-page .vacancies-table {
+    background: #fff;
+    border-radius: 4px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Стилі для сторінки управління заявками */
+.manage-applications-page {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.manage-applications-page .application-form {
+    background: #fff;
+    padding: 20px;
+    border-radius: 4px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.manage-applications-page .applications-table {
+    background: #fff;
+    border-radius: 4px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Стилі для сторінки зміни пароля */
+.change-password-page {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.change-password-page .form-group {
+    margin-bottom: 20px;
+}
+
+/* Стилі для сторінки редагування співбесіди */
+.edit-interview {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.edit-interview .interview-info {
+    margin-bottom: 20px;
+    padding: 15px;
+    background: #f9f9f9;
+    border-radius: 4px;
+}
+
+/* Адаптивність для форм */
+@media (max-width: 768px) {
+    .schedule-interview,
+    .manage-employees-page,
+    .education-page,
+    .work-experience-page,
+    .manage-users-page,
+    .manage-vacancies-page,
+    .manage-applications-page,
+    .change-password-page,
+    .edit-interview {
+        width: 95%;
+    }
+
+    .form-group {
+        margin-bottom: 10px;
+    }
+
+    .btn {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
